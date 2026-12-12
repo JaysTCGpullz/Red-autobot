@@ -5,7 +5,7 @@ GatewayIntentBits.GuildMessages,
 GatewayIntentBits.MessageContent
 ] });
 client.on('ready', () => {
-console.log(Logged in as ${client.user.tag}!);
+console.log("Logged in as ${client.user.tag}!");
 });
 client.on('messageCreate', msg => {
 if (msg.author.bot) return;
