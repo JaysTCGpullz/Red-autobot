@@ -13,4 +13,4 @@ if (msg.content === '!ping') {
 msg.reply('Pong!');
 }
 });
-client.login(env.DISCORD_TOKEN)
+client.login(process.env.DISCORD_TOKEN)
